@@ -561,7 +561,6 @@ We officially thank the following contributors for their help in making this rep
 - [@Bluemacro](https://github.com/Bluemacro)
 - [@BlueSkyID666](https://github.com/BlueSkyID666)
 - [@browseract-skill](https://github.com/browseract-skill)
-- [@bulkmockupsfiller-ai](https://github.com/bulkmockupsfiller-ai)
 - [@CahidArda](https://github.com/CahidArda)
 - [@CeciliaZ030](https://github.com/CeciliaZ030)
 - [@cj-ant](https://github.com/cj-ant)
@@ -845,6 +844,7 @@ We officially thank the following contributors for their help in making this rep
 - [@alexadams6ix](https://github.com/alexadams6ix)
 - [@NicolasMauro](https://github.com/NicolasMauro)
 - [@Prajeeth-12](https://github.com/Prajeeth-12)
+- [@joenayer](https://github.com/joenayer)
 
 ## Star History
 
